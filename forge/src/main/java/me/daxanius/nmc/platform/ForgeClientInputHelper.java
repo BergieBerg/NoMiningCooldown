@@ -6,7 +6,7 @@ import me.daxanius.nmc.platform.services.IClientInputHelper;
 import net.minecraft.client.KeyMapping;
 import net.minecraftforge.client.event.RegisterKeyMappingsEvent;
 import net.minecraftforge.event.TickEvent;
-import net.minecraftforge.eventbus.api.listener.SubscribeEvent;
+import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 
 import java.util.ArrayList;
@@ -36,7 +36,7 @@ public class ForgeClientInputHelper implements IClientInputHelper {
     }
 
     @Override
-    public Object registerKeyBinding(String translationKey, int defaultKeyCode, KeyMapping.Category category) {
+    public Object registerKeyBinding(String translationKey, int defaultKeyCode, String category) {
         KeyMapping key = new KeyMapping(translationKey, defaultKeyCode, category);
         keyMappings.add(key);
         return key;

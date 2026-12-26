@@ -13,7 +13,7 @@ public class FabricClientInputHelper implements IClientInputHelper {
     private final List<Runnable> tickCallbacks = new ArrayList<>();
 
     @Override
-    public Object registerKeyBinding(String translationKey, int defaultKeyCode, KeyMapping.Category category) {
+    public Object registerKeyBinding(String translationKey, int defaultKeyCode, String category) {
         return KeyBindingHelper.registerKeyBinding(new KeyMapping(
                 translationKey,
                 InputConstants.Type.KEYSYM,

@@ -10,7 +10,7 @@ public interface IClientInputHelper {
      * @param category        The keybinding category translation key.
      * @return An opaque handle (could be any platform-specific object)
      */
-    Object registerKeyBinding(String translationKey, int defaultKeyCode, KeyMapping.Category category);
+    Object registerKeyBinding(String translationKey, int defaultKeyCode, String category);
 
     /**
      * Register a callback to run each client tick.

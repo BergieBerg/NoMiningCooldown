@@ -29,7 +29,7 @@ public class NeoForgeClientInputHelper implements IClientInputHelper {
     }
 
     @Override
-    public Object registerKeyBinding(String translationKey, int defaultKeyCode, KeyMapping.Category category) {
+    public Object registerKeyBinding(String translationKey, int defaultKeyCode, String category) {
         KeyMapping key = new KeyMapping(translationKey, defaultKeyCode, category);
         keyMappings.add(key);
         return key;

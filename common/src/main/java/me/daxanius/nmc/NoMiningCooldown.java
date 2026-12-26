@@ -5,6 +5,8 @@ import net.minecraft.client.KeyMapping;
 import net.minecraft.network.chat.Component;
 import org.lwjgl.glfw.GLFW;
 
+import static net.minecraft.client.KeyMapping.CATEGORY_MISC;
+
 public class NoMiningCooldown {
     private static Object toggleKey;
     public static boolean cooldownFixEnabled = true;
@@ -13,7 +15,7 @@ public class NoMiningCooldown {
         toggleKey = Services.CLIENT_INPUT.registerKeyBinding(
                 "key.nmc.toggle",
                 GLFW.GLFW_KEY_G,
-                KeyMapping.Category.MISC
+                CATEGORY_MISC
         );
 
         Services.CLIENT_INPUT.onClientTick(() -> {
